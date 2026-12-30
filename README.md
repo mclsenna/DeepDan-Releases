@@ -6,7 +6,7 @@
 
 ## 开始
 
-1. 在 [Releases](../../releases/latest) 下载 `DeepDan-…-windows.zip`，**全部解压**。
+1. 打开 [Releases](../../releases/latest)，在页面下方的 *Assets* 里下载 `DeepDan-…-windows.zip`（不是 *Source code*），**全部解压**。
 2. 双击解压出来的 `DeepDan.exe`，不要把它单独移出文件夹。第一次启动要等一会儿，然后浏览器会自动打开牌桌。
 3. 选择几个人玩、谁坐哪里，开始比赛。
 
@@ -19,7 +19,7 @@
 ## 有什么
 
 - 从 2 打到 A 的完整比赛：进贡、还贡、抗贡、逢人配。
-- 0 到 4 个真人，其余由 AI 来打。可选 DeepDan 2.4（最强）、2.1、1.0 和规则机器人，还能让 AI 多想几步。
+- 0 到 4 个真人，其余由 AI 来打。可选 DeepDan 2.4（最强）、2.1、1.0 和规则机器人。DeepDan 默认会多想几步，每手最多 5 秒；电脑比较慢时，可以在选座位时关掉。
 - 提示、理牌分组、记牌器，以及两队牌力相近的发牌。
 - 中文和英文。
 
@@ -29,7 +29,7 @@
 
 ## 许可
 
-**仅限非商业使用。** DeepDan 从 2.1 起学习过 [DanLM](https://github.com/dashidhy/DanLM) 的判断。DanLM 采用 Apache License 2.0，并附加了非商业限制，因此本程序也只能用于非商业目的，见 `licences/DANLM-LICENSE.txt`。DeepDan 是独立的项目，与 DanLM 的作者没有关系。程序里还包含 Python、PyTorch 和 NumPy，它们的许可在 `licences` 文件夹里。
+**仅限非商业使用。** DeepDan 从 2.1 起学习过 [DanLM](https://github.com/dashidhy/DanLM) 的判断。DanLM 采用 Apache License 2.0，并附加了非商业限制，因此本程序也只能用于非商业目的，见 `licences/DANLM-LICENSE.txt`。DeepDan 是独立的项目，与 DanLM 的作者没有关系。程序里还包含 Python 和 NumPy，它们的许可在 `licences` 文件夹里。
 
 程序按现状提供，不作任何保证。
 
@@ -41,7 +41,7 @@ Play 掼蛋 (Guandan) with and against DeepDan, an AI that taught itself much of
 
 ### Start
 
-1. Download `DeepDan-…-windows.zip` from [Releases](../../releases/latest) and unpack **all of it**.
+1. Open [Releases](../../releases/latest), download `DeepDan-…-windows.zip` under *Assets* (not *Source code*), and unpack **all of it**.
 2. Double-click the unpacked `DeepDan.exe`, and keep it in its folder. The first start takes a while, then the table opens in your browser.
 3. Choose how many people play and who sits where, and start the match.
 
@@ -54,7 +54,7 @@ Keep the black window open: closing it ends the game.
 ### What it has
 
 - Whole matches from 2 to A, with tribute, return, refused tribute and wild cards.
-- 0 to 4 people, and AIs in the other seats: DeepDan 2.4 (the strongest), 2.1, 1.0 or a rule bot. They can also think ahead.
+- 0 to 4 people, and AIs in the other seats: DeepDan 2.4 (the strongest), 2.1, 1.0 or a rule bot. DeepDan thinks ahead for up to 5 seconds a move. On a slow computer, you can turn that off where you choose the seats.
 - Hints, groups to sort your hand, a card counter, and deals that give both teams about equally good cards.
 - Chinese and English.
 
@@ -64,6 +64,6 @@ It needs 64-bit Windows 10 or 11.
 
 ### Licence
 
-**For non-commercial use only.** From 2.1 on, DeepDan has learned from the judgement of [DanLM](https://github.com/dashidhy/DanLM), which is under the Apache License 2.0 with a non-commercial restriction. So this program is for non-commercial use too: see `licences/DANLM-LICENSE.txt`. DeepDan is a separate project and not connected to DanLM's authors. The program also contains Python, PyTorch and NumPy, whose licences are in the folder `licences`.
+**For non-commercial use only.** From 2.1 on, DeepDan has learned from the judgement of [DanLM](https://github.com/dashidhy/DanLM), which is under the Apache License 2.0 with a non-commercial restriction. So this program is for non-commercial use too: see `licences/DANLM-LICENSE.txt`. DeepDan is a separate project and not connected to DanLM's authors. The program also contains Python and NumPy, whose licences are in the folder `licences`.
 
 It is provided as it is, without any warranty.
