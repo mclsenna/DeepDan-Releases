@@ -6,8 +6,8 @@
 
 ## 开始
 
-1. 在 [Releases](../../releases/latest) 下载 `DeepDan-…-windows.zip`，解压。
-2. 双击 `DeepDan.exe`。第一次启动要等一会儿，然后浏览器会自动打开牌桌。
+1. 在 [Releases](../../releases/latest) 下载 `DeepDan-…-windows.zip`，**全部解压**。
+2. 双击解压出来的 `DeepDan.exe`，不要把它单独移出文件夹。第一次启动要等一会儿，然后浏览器会自动打开牌桌。
 3. 选择几个人玩、谁坐哪里，开始比赛。
 
 黑色窗口要一直开着，关掉它牌桌就结束了。
@@ -41,8 +41,8 @@ Play 掼蛋 (Guandan) with and against DeepDan, an AI that taught itself much of
 
 ### Start
 
-1. Download `DeepDan-…-windows.zip` from [Releases](../../releases/latest) and unpack it.
-2. Double-click `DeepDan.exe`. The first start takes a while, then the table opens in your browser.
+1. Download `DeepDan-…-windows.zip` from [Releases](../../releases/latest) and unpack **all of it**.
+2. Double-click the unpacked `DeepDan.exe`, and keep it in its folder. The first start takes a while, then the table opens in your browser.
 3. Choose how many people play and who sits where, and start the match.
 
 Keep the black window open: closing it ends the game.
