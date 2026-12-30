@@ -19,7 +19,7 @@
 ## 有什么
 
 - 从 2 打到 A 的完整比赛：进贡、还贡、抗贡、逢人配。
-- 0 到 4 个真人，其余由 AI 来打。可选 DeepDan 2.4（最强）、2.1、1.0 和规则机器人。DeepDan 默认会多想几步，每手最多 5 秒；电脑比较慢时，可以在选座位时关掉。
+- 0 到 4 个真人，其余由 AI 来打。可选 DeepDan 2.5（最强）、2.4、2.3、2.2、2.1、1.0 和规则机器人。DeepDan 默认会多想几步，每手最多 5 秒；电脑比较慢时，可以在选座位时关掉。
 - 提示、理牌分组、记牌器，以及两队牌力相近的发牌。
 - 中文和英文。
 
@@ -54,7 +54,7 @@ Keep the black window open: closing it ends the game.
 ### What it has
 
 - Whole matches from 2 to A, with tribute, return, refused tribute and wild cards.
-- 0 to 4 people, and AIs in the other seats: DeepDan 2.4 (the strongest), 2.1, 1.0 or a rule bot. DeepDan thinks ahead for up to 5 seconds a move. On a slow computer, you can turn that off where you choose the seats.
+- 0 to 4 people, and AIs in the other seats: DeepDan 2.5 (the strongest), 2.4, 2.3, 2.2, 2.1, 1.0 or a rule bot. DeepDan thinks ahead for up to 5 seconds a move. On a slow computer, you can turn that off where you choose the seats.
 - Hints, groups to sort your hand, a card counter, and deals that give both teams about equally good cards.
 - Chinese and English.
 
